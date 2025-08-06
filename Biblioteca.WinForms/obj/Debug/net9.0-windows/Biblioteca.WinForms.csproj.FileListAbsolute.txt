@@ -1,0 +1,14 @@
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\bin\Debug\net9.0-windows\Biblioteca.WinForms.exe
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\bin\Debug\net9.0-windows\Biblioteca.WinForms.deps.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\bin\Debug\net9.0-windows\Biblioteca.WinForms.runtimeconfig.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\bin\Debug\net9.0-windows\Biblioteca.WinForms.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\bin\Debug\net9.0-windows\Biblioteca.WinForms.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.AssemblyInfoInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.AssemblyInfo.cs
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.csproj.CoreCompileInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\refint\Biblioteca.WinForms.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\Biblioteca.WinForms.genruntimeconfig.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.WinForms\obj\Debug\net9.0-windows\ref\Biblioteca.WinForms.dll

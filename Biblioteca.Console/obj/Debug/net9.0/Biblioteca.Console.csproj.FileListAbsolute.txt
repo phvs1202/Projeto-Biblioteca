@@ -1,0 +1,14 @@
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\bin\Debug\net9.0\Biblioteca.Console.exe
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\bin\Debug\net9.0\Biblioteca.Console.deps.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\bin\Debug\net9.0\Biblioteca.Console.runtimeconfig.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\bin\Debug\net9.0\Biblioteca.Console.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\bin\Debug\net9.0\Biblioteca.Console.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.AssemblyInfoInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.AssemblyInfo.cs
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.csproj.CoreCompileInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\refint\Biblioteca.Console.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\Biblioteca.Console.genruntimeconfig.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Console\obj\Debug\net9.0\ref\Biblioteca.Console.dll

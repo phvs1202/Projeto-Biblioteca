@@ -1,0 +1,11 @@
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\bin\Debug\net9.0\Biblioteca.Domain.deps.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\bin\Debug\net9.0\Biblioteca.Domain.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\bin\Debug\net9.0\Biblioteca.Domain.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.AssemblyInfoInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.AssemblyInfo.cs
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\refint\Biblioteca.Domain.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\Biblioteca.Domain.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Domain\obj\Debug\net9.0\ref\Biblioteca.Domain.dll

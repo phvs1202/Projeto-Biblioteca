@@ -1,0 +1,17 @@
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Application.deps.json
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Application.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Application.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Domain.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Infrastructure.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Domain.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\bin\Debug\net9.0\Biblioteca.Infrastructure.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.csproj.AssemblyReference.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.AssemblyInfoInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.AssemblyInfo.cs
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.csproj.CoreCompileInputs.cache
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Bibliote.A09E2D7B.Up2Date
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\refint\Biblioteca.Application.dll
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\Biblioteca.Application.pdb
+C:\Projetos\ProjetoBiblioteca\ProjetoBiblioteca\Biblioteca.Application\obj\Debug\net9.0\ref\Biblioteca.Application.dll
